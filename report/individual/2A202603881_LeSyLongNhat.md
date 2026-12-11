@@ -132,6 +132,18 @@ Safety filter đơn giản kẹp góc lái theo `atan(a_lat_max L/v²)` và phan
 
 ## 5. Bonus và hình minh họa
 
+### Đối chiếu các bonus không cần mã lớp
+
+| Bonus | Điểm theo rubric | Triển khai và bằng chứng |
+|---|---|---|
+| MPC | +3 | `mpc_step` trong `src/av/av_lab/solution.py`; kết quả `sweep-delay --mpc` trong `results.json` và `results/delay_sweep.csv`. Bảng TN A ở mục 2 so sánh MPC có/không bù trễ với pure pursuit và Stanley tại cùng tốc độ và mức trễ. |
+| Safety filter | +3 | `safety_filter` trong cùng file lời giải; kết quả `eval --safety` trong `results.json` và `results/eval.csv`. Bảng bên dưới đối chiếu CTE rms, jerk settled và tỉ lệ hoàn thành có/không filter. |
+| Biểu đồ | +2 | `src/av/figures/plot.py` đọc trực tiếp CSV, sinh `delay_cte.png` và `safety_tradeoff.png`; có nhãn trục, đơn vị, chú thích, mỗi ảnh dưới 500 KB. |
+
+Ba mục trên không cần API key hoặc mã Key Coach. Tổng điểm bonus đề xuất là +8, phụ thuộc Coach đánh giá điều kiện rubric; tổng điểm nhánh không vượt 100. Mã lớp chỉ cần cho bonus thử thách `tier`.
+
+### MPC và biểu đồ
+
 MPC dự đoán sai số theo mô hình ngang tuyến tính, viết thành hàm mục tiêu bậc hai, dùng 60 vòng gradient với bước `1/λ_max(H)`, sau mỗi vòng kẹp góc và giới hạn biến thiên tuần tự. Phép kẹp tuần tự bảo đảm lệnh khả thi nhưng không phải phép chiếu Euclid chính xác lên toàn bộ đa diện; không tuyên bố đã tìm nghiệm QP tối ưu. Warm start từ lời giải trước do harness cung cấp. Bản bù trễ dự đoán trạng thái qua hàng đợi lệnh trước khi gọi cùng bộ giải.
 
 ![CTE theo trễ, đường trống](../../src/av/figures/delay_cte.png)
