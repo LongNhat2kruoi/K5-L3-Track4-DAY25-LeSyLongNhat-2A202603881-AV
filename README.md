@@ -1,3 +1,51 @@
+# Bài nộp Day 25 · Lê Sỹ Long Nhật · AV
+
+- **MSSV:** 2A202603881 · **Lớp:** K5 L3 · **Track:** 4.
+- **Nhánh thực hiện:** AV; bonus MPC, safety filter và biểu đồ. Chưa thực hiện nhánh Robot.
+- **Báo cáo:** [Phân tích thí nghiệm và kết quả](report/individual/2A202603881_LeSyLongNhat.md).
+- **Mã nguồn:** [solution.py](src/av/av_lab/solution.py).
+- **Dữ liệu:** [results.json](src/av/results.json) · [các bảng CSV và nhật ký](src/av/results/).
+- **Biểu đồ:** [CTE theo trễ](src/av/figures/delay_cte.png) · [Safety filter](src/av/figures/safety_tradeoff.png).
+
+## Kết quả bài thực hành
+
+| Nội dung | Kết quả |
+|---|---|
+| TODO 1–7 và hai hàm bonus | 25/25 test PASS, không skip |
+| Kiểm tra tái lập | `verify.py --rerun`: 56/56 mục PASS |
+| Đỗ xe | Thành công 3/3 bãi |
+| Quét trễ có MPC | 45 lượt, đủ lưới bắt buộc |
+| Tuning | 36 lượt; chọn `k_lat=2.5`, `k_soft=1.0` tại trễ 0.1 s |
+| Eval có/không safety filter | 32 lượt trên seed eval |
+| Controller không filter, v_set 23 m/s, trễ 0 s | Hoàn thành 3/4; CTE trung vị 0.384 m, jerk settled 11.162 m/s³ |
+| Bonus thử thách theo mã lớp | Chưa chạy, chờ mã Key Coach |
+
+Kết quả ở trễ 0 s chưa đạt đủ ngưỡng hiệu quả của rubric. PASS của verifier xác nhận tính nhất quán và tái lập, không đồng nghĩa đạt mọi ngưỡng chất lượng. Báo cáo ghi rõ giới hạn, lịch sử khôi phục file kết quả và nguồn hỗ trợ.
+
+## Chạy lại bài nộp
+
+Từ thư mục gốc repo, dùng PowerShell:
+
+```powershell
+cd src/av
+py -m venv .venv
+.venv/Scripts/python.exe -m pip install -r requirements.txt matplotlib
+.venv/Scripts/python.exe -m pytest -q
+.venv/Scripts/python.exe verify.py --rerun
+```
+
+Để tạo lại kết quả và biểu đồ từ dự đoán đã lưu:
+
+```powershell
+.venv/Scripts/python.exe run_lab.py all --mpc --safety --mssv 2A202603881
+.venv/Scripts/python.exe figures/plot.py
+.venv/Scripts/python.exe verify.py --rerun
+```
+
+Chạy tuần tự các lệnh thí nghiệm vì cùng ghi `results.json`. Hướng dẫn và đề bài gốc được giữ bên dưới để đối chiếu.
+
+---
+
 <p align="center">
   <img src="docs/guide/assets/hero.svg" alt="Lập kế hoạch và điều khiển · Track 4 · Day 25" width="100%">
 </p>

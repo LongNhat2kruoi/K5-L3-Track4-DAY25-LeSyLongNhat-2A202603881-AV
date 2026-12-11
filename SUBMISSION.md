@@ -1,5 +1,18 @@
 # Nộp bài Day 25 · K5 L3L4 · Track 4
 
+## Thông tin bài nộp hiện tại
+
+- **Họ tên:** Lê Sỹ Long Nhật · **MSSV:** 2A202603881 · **Nhánh chính:** AV.
+- **Repo:** [K5-L3-Track4-DAY25-LeSyLongNhat-2A202603881-AV](https://github.com/LongNhat2kruoi/K5-L3-Track4-DAY25-LeSyLongNhat-2A202603881-AV).
+- **Báo cáo:** [2A202603881_LeSyLongNhat.md](report/individual/2A202603881_LeSyLongNhat.md).
+- **Trạng thái local:** đủ mã, kết quả, nhật ký, báo cáo và hai biểu đồ; 25/25 test và 56/56 mục tái lập PASS.
+- **Bonus:** MPC, safety filter, biểu đồ; `tier` chờ mã Key Coach. Không nộp nhánh Robot.
+- **Còn ngoài workspace:** commit/push, kiểm tra quyền Public, gửi URL trên LMS và bảo vệ miệng. Chưa xác nhận hoàn thành các bước này.
+
+Xem [danh sách tệp AV](src/av/SUBMISSION.md) và các hạn chế hiệu quả trong báo cáo trước khi nộp. Quy định gốc được giữ bên dưới.
+
+---
+
 Bài nộp cá nhân. Chọn AV hoặc Robot làm nhánh chính để đặt tên fork, chạy bộ kiểm và nộp báo cáo. [Cách fork và clone](README.md#bắt-đầu).
 
 Nếu hoàn thành cả hai nhánh, đặt tên fork theo nhánh chính, giữ nhánh phụ trong cùng fork, chạy `python verify.py --rerun` trong thư mục của cả hai nhánh và thêm mục `# Nhánh phụ` vào cuối cùng tệp báo cáo. Nộp một URL fork như bình thường để nhận [điểm cộng](RUBRIC.md#điểm-cộng-khi-hoàn-thành-cả-hai-nhánh).

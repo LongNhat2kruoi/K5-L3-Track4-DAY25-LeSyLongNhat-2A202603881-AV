@@ -1,5 +1,21 @@
 # Nộp bài Day 25 · K5 L3L4 · Track 4 · Nhánh AV
 
+## Đối chiếu bài nộp 2A202603881
+
+- [x] [Lời giải TODO và bonus](av_lab/solution.py).
+- [x] [Kết quả JSON](results.json), gồm dự đoán A/B/C ghi trước thí nghiệm.
+- [x] CSV: [parking](results/parking.csv), [delay_sweep](results/delay_sweep.csv), [tune](results/tune.csv), [eval](results/eval.csv), [runs](results/runs.csv).
+- [x] [Báo cáo cá nhân đã điền](../../report/individual/2A202603881_LeSyLongNhat.md).
+- [x] [Script vẽ hình](figures/plot.py), [hình CTE](figures/delay_cte.png), [hình safety](figures/safety_tradeoff.png); mỗi ảnh dưới 500 KB.
+- [x] `pytest -q`: 25/25 test PASS; `verify.py --rerun`: 56/56 mục PASS.
+- [ ] Bonus `tier`: chờ mã lớp, để thực hiện sau.
+- [ ] Commit/push, kiểm tra Public và nộp LMS.
+- [ ] Bảo vệ miệng với Coach.
+
+Các mục đã đánh dấu thể hiện tệp và kiểm tra trong workspace, không phải xác nhận điểm. Ở trễ 0 s, controller chưa đạt ngưỡng hoàn thành, CTE và jerk trong rubric; số đo được trình bày nguyên trạng trong báo cáo.
+
+---
+
 Xem [quy ước tên fork và hạn nộp](../../SUBMISSION.md). Nộp URL fork GitHub **Public** cá nhân trên LMS.
 
 ## Tệp nộp

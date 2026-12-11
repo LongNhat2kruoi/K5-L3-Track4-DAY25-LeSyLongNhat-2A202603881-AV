@@ -1,3 +1,13 @@
+## Bài thực hiện của Lê Sỹ Long Nhật · 2A202603881
+
+Nhánh AV đã có lời giải TODO 1–7, MPC và safety filter trong [solution.py](av_lab/solution.py). Kết quả gồm 3 lượt parking, 45 lượt quét trễ, 36 lượt tuning và 32 lượt eval có/không filter. Bộ test đạt 25/25; kiểm tra tái lập đạt 56/56 mục PASS.
+
+Đọc [báo cáo cá nhân](../../report/individual/2A202603881_LeSyLongNhat.md) để xem dự đoán, bảng kết quả, các ngưỡng chưa đạt và giải thích cơ chế trễ. [Biểu đồ CTE](figures/delay_cte.png) và [biểu đồ safety filter](figures/safety_tradeoff.png) được vẽ từ CSV bằng [plot.py](figures/plot.py).
+
+MSSV dùng cho mọi lệnh là `2A202603881`. Bonus `tier` chưa chạy vì chưa có mã lớp. Chạy các thí nghiệm tuần tự; không chạy đồng thời các lệnh ghi kết quả. Phần bên dưới là hướng dẫn gốc của lab.
+
+---
+
 <p align="center">
   <img src="../../docs/guide/assets/hero.svg" alt="Lập kế hoạch và điều khiển · Track 4 · Day 25" width="100%">
 </p>
